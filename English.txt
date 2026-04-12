@@ -1,0 +1,32 @@
+// Play
+Play
+// Scores
+Leaderboard
+// Options
+Settings
+// Exit
+Exit
+// Better scores
+Best players
+// Press any key
+Press any key
+// New game
+New game
+// Old level
+Start from old level
+// Menu
+Menu
+// Level
+Level
+// Options (ingame)
+Modifiers
+// Score
+Score
+// Lives
+Lives
+// Article
+Tart %d
+// Question
+Enter the article number 
+from the Universal Declaration of Human Rights 
+to get 50 points

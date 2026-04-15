@@ -13,7 +13,7 @@ Press any key
 // New game
 New game
 // Old level
-Start from old level
+From level
 // Menu
 Menu
 // Level
@@ -25,8 +25,57 @@ Score
 // Lives
 Lives
 // Article
-Tart %d
+Article %d
 // Question
 Enter the article number 
 from the Universal Declaration of Human Rights 
 to get 50 points
+// Copied from https://www.un.org/en/about-us/universal-declaration-of-human-rights
+// Article 1
+All human beings are born free and equal in dignity and rights. They are endowed with reason and conscience and should act towards one another in a spirit of brotherhood.
+// Article 2
+Everyone is entitled to all the rights and freedoms set forth in this Declaration, without distinction of any kind, such as race, colour, sex, language, religion, political or other opinion, national or social origin, property, birth or other status. Furthermore, no distinction shall be made on the basis of the political, jurisdictional or international status of the country or territory to which a person belongs, whether it be independent, trust, non-self-governing or under any other limitation of sovereignty.
+// Article 3
+Everyone has the right to life, liberty and security of person.
+// Article 4
+No one shall be held in slavery or servitude; slavery and the slave trade shall be prohibited in all their forms.
+// Article 5
+No one shall be subjected to torture or to cruel, inhuman or degrading treatment or punishment.
+// Article 6
+Everyone has the right to recognition everywhere as a person before the law.
+// Article 7
+All are equal before the law and are entitled without any discrimination to equal protection of the law. 
+All are entitled to equal protection against any discrimination in violation of this Declaration and against any incitement to such discrimination.
+// Article 8
+Everyone has the right to an effective remedy by the competent national tribunals for acts violating the fundamental rights granted him by the constitution or by law.
+// Article 9
+No one shall be subjected to arbitrary arrest, detention or exile.
+// Article 10
+Everyone is entitled in full equality to a fair and public hearing by an independent and impartial tribunal, 
+in the determination of his rights and obligations and of any criminal charge against him.
+// Article 11
+1.Everyone charged with a penal offence has the right to be presumed innocent until proved guilty according to law in a public trial at which he has had all the guarantees necessary for his defence.
+2.No one shall be held guilty of any penal offence on account of any act or omission which did not constitute a penal offence, 
+under national or international law, at the time when it was committed. 
+Nor shall a heavier penalty be imposed than the one that was applicable at the time the penal offence was committed.
+// Article 12
+No one shall be subjected to arbitrary interference with his privacy, family, home or correspondence, nor to attacks upon his honour and reputation. 
+Everyone has the right to the protection of the law against such interference or attacks.
+// Article 13
+// Article 14
+// Article 15
+// Article 16
+// Article 17
+// Article 27
+1.Everyone has the right freely to participate in the cultural life of the community, to enjoy the arts and to share in scientific advancement and its benefits.
+2.Everyone has the right to the protection of the moral and material interests resulting from any scientific, literary or artistic production of which he is the author.
+// Article 28
+Everyone is entitled to a social and international order in which the rights and freedoms set forth in this Declaration can be fully realized.
+// Article 29
+1.Everyone has duties to the community in which alone the free and full development of his personality is possible.
+2.In the exercise of his rights and freedoms, everyone shall be subject only to such limitations as are determined by law solely for the purpose of securing due recognition and respect for the rights and freedoms of others and of meeting the just requirements of morality, public order and the general welfare in a democratic society.
+3.These rights and freedoms may in no case be exercised contrary to the purposes and principles of the United Nations.
+// Article 30
+Nothing in this Declaration may be interpreted as implying for any State, 
+group or person any right to engage in any activity or to perform 
+any act aimed at the destruction of any of the rights and freedoms set forth herein.

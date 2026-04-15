@@ -1,0 +1,30 @@
+// Play
+Spielen
+// Scores
+Bestenliste
+// Options
+Optionen
+// Exit
+Beenden
+// Better scores
+Die besten Spieler
+// Press any key
+Drücke eine beliebige Taste
+// New game
+Neues Spiel
+// Old level
+Altes Niveau
+// Menu
+Menü
+// Level
+Niveau
+// Options (ingame)
+Modifikatoren
+// Score
+Spielstand
+// Lives
+Leben
+// Article
+Artikel %d
+// Question
+Geben Sie die Artikelnummer der Allgemeinen Erklärung der Menschenrechte ein, um 50 Punkte zu erhalten.
